@@ -1,0 +1,24 @@
+NB2 dispersion 0
+policy                  lazy   mc  point  reactive  replay
+sample budget mode                                        
+P5     0.35   equal      133  158    158        57     158
+              original   140  161    161        59     161
+              strict     133  158    158        53     158
+       0.60   equal      208  238    238        98     238
+              original   213  240    240       100     240
+              strict     208  238    238        94     238
+       0.85   equal      271  277    277       138     282
+              original   273  279    279       137     283
+              strict     271  277    277       132     282
+P7     0.60   equal      288  315    315       184     315
+              original   288  315    315       182     315
+              strict     288  315    315       182     315
+       0.88   equal      363  368    368       270     371
+              original   363  368    368       263     368
+              strict     363  368    368       263     371
+equal k 7
+equal successes 1
+original k 5
+original successes 0
+strict k 5
+strict successes 1

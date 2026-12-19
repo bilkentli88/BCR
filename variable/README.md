@@ -1,0 +1,9 @@
+# Variable-demand simulation for the IP&M revision
+
+Run python run.py /path/to/budgeted-continual-retrieval-77EC.zip with the original ZIP (not bundled), numpy 2.3.5, pandas 2.2.3 and scikit-learn 1.8.0. The run overwrites results.csv, cells.csv and episodes.csv.gz. The manifest uses the original relative input path. See protocol.md for the pre-run design. Local hashes are not external timestamps.
+
+The archive supplies the original training data and measured success flags. All test workloads here are new simulations. CGS columns are proportions. Columns ending in _k count maintained units. The condition-level CSV reports percentage-point differences, first policy minus second. The oracle uses outcomes and is only a diagnostic. The 54,000 rows reuse 3,000 test seeds across three budgets and six conditions. E6 overrides a quarter of draws, changing the level only for low draws. The binary cue is imposed experimentally. Its availability in real systems has not been established.
+
+E2 isolates the advantage of knowing total affected volume. The calibrated optimizer gains 0.086 pp against one validation count per regime and budget but loses 0.279 pp to two validation counts indexed by the same cue. The original planner loses 0.688 pp to the single count. E5 reverses the signal and exposes sensitivity to distribution shifts. No evidence here supports superiority over the signal-aware lookup. These are exploratory results under one generator and action profile. They do not replace the archived P4 estimate or the Wikimedia evaluation.
+
+Suggested next test: train a predictor of volume from earlier observations, then compare decision policies on untouched time windows with matched information. Report uncertain demand and expected repair saturation separately. Keep the signal lookup in the comparison.

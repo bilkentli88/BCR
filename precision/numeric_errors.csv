@@ -1,0 +1,82 @@
+year,question,entity,routed,field,retrieved,evidence,prediction,reference,source_match,numeric,correct,literal
+1997,How many years can a newborn expect to live in Bolivia?,11,11,1,1,Bolivia (1997) life expectancy in years: 62.05.,62,62.05,True,62.0,False,False
+1997,How much gross domestic product per person does Cote d'Ivoire have?,30,30,2,2,Cote d'Ivoire (1997) GDP per capita: 1786.27.,97.27,1786.27,True,97.27,False,False
+1997,How much gross domestic product per person does Djibouti have?,35,35,2,2,Djibouti (1997) GDP per capita: 1895.02.,.2,1895.02,True,0.2,False,False
+1997,How many people live in Ghana?,48,48,0,0,Ghana (1997) population in persons: 18418288.,69,18418288.0,True,69.0,False,False
+1997,How many people live in Hungary?,56,56,0,0,Hungary (1997) population in persons: 10244684.,69244684,10244684.0,True,69244684.0,False,False
+1997,How many people live in Indonesia?,59,59,0,0,Indonesia (1997) population in persons: 199278000.,2,199278000.0,True,2.0,False,False
+1997,What is the current population of Lesotho?,73,73,0,0,Lesotho (1997) population in persons: 1982823.,273,1982823.0,True,273.0,False,False
+1997,How many people live in Lesotho?,73,73,0,0,Lesotho (1997) population in persons: 1982823.,2,1982823.0,True,2.0,False,False
+1997,How much gross domestic product per person does Mongolia have?,83,83,2,2,Mongolia (1997) GDP per capita: 1902.25.,190.25,1902.25,True,190.25,False,False
+1997,What is the GDP per capita of Oman?,96,96,2,2,Oman (1997) GDP per capita: 19702.06.,702.06.,19702.06,True,702.06,False,False
+1997,How much gross domestic product per person does Oman have?,96,96,2,2,Oman (1997) GDP per capita: 19702.06.,69.6,19702.06,True,69.6,False,False
+1997,How many people live in Slovenia?,115,115,0,0,Slovenia (1997) population in persons: 2011612.,69,2011612.0,True,69.0,False,False
+1997,How many people live in Sri Lanka?,119,119,0,0,Sri Lanka (1997) population in persons: 18698655.,698655,18698655.0,True,698655.0,False,False
+1997,How much gross domestic product per person does Taiwan have?,125,125,2,2,Taiwan (1997) GDP per capita: 20206.82.,6.82,20206.82,True,6.82,False,False
+2002,How many people live in Albania?,1,1,0,0,Albania (2002) population in persons: 3508512.,345,3508512.0,True,345.0,False,False
+2002,How many years can a newborn expect to live in Angola?,3,3,1,1,Angola (2002) life expectancy in years: 41.00.,4,41.0,True,4.0,False,False
+2002,What is the current population of Australia?,5,5,0,0,Australia (2002) population in persons: 19546792.,546792,19546792.0,True,546792.0,False,False
+2002,How many people live in Australia?,5,5,0,0,Australia (2002) population in persons: 19546792.,4,19546792.0,True,4.0,False,False
+2002,How many people live in Bangladesh?,8,8,0,0,Bangladesh (2002) population in persons: 135656790.,69,135656790.0,True,69.0,False,False
+2002,How many people live in Brazil?,14,14,0,0,Brazil (2002) population in persons: 179914212.,69,179914212.0,True,69.0,False,False
+2002,How many people live in Cameroon?,19,19,0,0,Cameroon (2002) population in persons: 15929988.,62,15929988.0,True,62.0,False,False
+2002,What is the GDP per capita of Cameroon?,19,19,2,2,Cameroon (2002) GDP per capita: 1934.01.,3,1934.01,True,3.0,False,False
+2002,How much gross domestic product per person does Cameroon have?,19,19,2,2,Cameroon (2002) GDP per capita: 1934.01.,1.2,1934.01,True,1.2,False,False
+2002,How many people live in Chile?,23,23,0,0,Chile (2002) population in persons: 15497046.,62,15497046.0,True,62.0,False,False
+2002,How much gross domestic product per person does Czech Republic have?,33,33,2,2,Czech Republic (2002) GDP per capita: 17596.21.,596.21.,17596.21,True,596.21,False,False
+2002,How much gross domestic product per person does Djibouti have?,35,35,2,2,Djibouti (2002) GDP per capita: 1908.26.,62.26,1908.26,True,62.26,False,False
+2002,How many people live in Hungary?,56,56,0,0,Hungary (2002) population in persons: 10083313.,69,10083313.0,True,69.0,False,False
+2002,How much gross domestic product per person does India have?,58,58,2,2,India (2002) GDP per capita: 1746.77.,77.77,1746.77,True,77.77,False,False
+2002,How many years can a newborn expect to live in Iraq?,61,61,1,1,Iraq (2002) life expectancy in years: 57.05.,57,57.05,True,57.0,False,False
+2002,How many years can a newborn expect to live in Jamaica?,65,65,1,1,Jamaica (2002) life expectancy in years: 72.05.,7,72.05,True,7.0,False,False
+2002,How much gross domestic product per person does Japan have?,66,66,2,2,Japan (2002) GDP per capita: 28604.59.,290604.59.,28604.59,True,290604.59,False,False
+2002,How much gross domestic product per person does Mauritania have?,80,80,2,2,Mauritania (2002) GDP per capita: 1579.02.,1.2,1579.02,True,1.2,False,False
+2002,How many people live in Mauritius?,81,81,0,0,Mauritius (2002) population in persons: 1200206.,62,1200206.0,True,62.0,False,False
+2002,How many years can a newborn expect to live in Mozambique?,86,86,1,1,Mozambique (2002) life expectancy in years: 44.03.,4,44.03,True,4.0,False,False
+2002,How many people live in Namibia?,88,88,0,0,Namibia (2002) population in persons: 1972153.,2,1972153.0,True,2.0,False,False
+2002,How many years can a newborn expect to live in Norway?,95,95,1,1,Norway (2002) life expectancy in years: 79.05.,7905,79.05,True,7905.0,False,False
+2002,How much gross domestic product per person does Oman have?,96,96,2,2,Oman (2002) GDP per capita: 19774.84.,774.84,19774.84,True,774.84,False,False
+2002,How much gross domestic product per person does Portugal have?,103,103,2,2,Portugal (2002) GDP per capita: 19970.91.,970.91.,19970.91,True,970.91,False,False
+2002,How much gross domestic product per person does Saudi Arabia have?,109,109,2,2,Saudi Arabia (2002) GDP per capita: 19014.54.,4,19014.54,True,4.0,False,False
+2002,What is the current population of Slovenia?,115,115,0,0,Slovenia (2002) population in persons: 2011497.,3,2011497.0,True,3.0,False,False
+2002,How many people live in Slovenia?,115,115,0,0,Slovenia (2002) population in persons: 2011497.,62,2011497.0,True,62.0,False,False
+2002,What is the current population of Sri Lanka?,119,119,0,0,Sri Lanka (2002) population in persons: 19576783.,5,19576783.0,True,5.0,False,False
+2002,How many people live in Sri Lanka?,119,119,0,0,Sri Lanka (2002) population in persons: 19576783.,62,19576783.0,True,62.0,False,False
+2002,How much gross domestic product per person does Sudan have?,120,120,2,2,Sudan (2002) GDP per capita: 1993.40.,1.2,1993.4,True,1.2,False,False
+2002,How many years can a newborn expect to live in Syria?,124,124,1,1,Syria (2002) life expectancy in years: 73.05.,73,73.05,True,73.0,False,False
+2002,How much gross domestic product per person does Vietnam have?,137,137,2,2,Vietnam (2002) GDP per capita: 1764.46.,17.46,1764.46,True,17.46,False,False
+2002,"How many people live in Yemen, Rep.?",139,139,0,0,"Yemen, Rep. (2002) population in persons: 18701257.",124,18701257.0,True,124.0,False,False
+2007,How much gross domestic product per person does Bahrain have?,7,7,2,2,Bahrain (2007) GDP per capita: 29796.05.,9796.05.,29796.05,True,9796.05,False,False
+2007,How many people live in Bangladesh?,8,8,0,0,Bangladesh (2007) population in persons: 150448339.,69,150448339.0,True,69.0,False,False
+2007,How many years can a newborn expect to live in Bangladesh?,8,8,1,1,Bangladesh (2007) life expectancy in years: 64.06.,6,64.06,True,6.0,False,False
+2007,How many people live in Brazil?,14,14,0,0,Brazil (2007) population in persons: 190010647.,69,190010647.0,True,69.0,False,False
+2007,How many people live in Cameroon?,19,19,0,0,Cameroon (2007) population in persons: 17696293.,696293,17696293.0,True,696293.0,False,False
+2007,How much gross domestic product per person does Chad have?,22,22,2,2,Chad (2007) GDP per capita: 1704.06.,67.6,1704.06,True,67.6,False,False
+2007,How much gross domestic product per person does China have?,24,24,2,2,China (2007) GDP per capita: 4959.11.,59.11,4959.11,True,59.11,False,False
+2007,How many people live in Cote d'Ivoire?,30,30,0,0,Cote d'Ivoire (2007) population in persons: 18013409.,6909,18013409.0,True,6909.0,False,False
+2007,How much gross domestic product per person does Czech Republic have?,33,33,2,2,Czech Republic (2007) GDP per capita: 22833.31.,92833.31.,22833.31,True,92833.31,False,False
+2007,How much gross domestic product per person does Equatorial Guinea have?,40,40,2,2,Equatorial Guinea (2007) GDP per capita: 12154.09.,12754.09,12154.09,True,12754.09,False,False
+2007,How many people live in Guatemala?,50,50,0,0,Guatemala (2007) population in persons: 12572928.,69,12572928.0,True,69.0,False,False
+2007,How many years can a newborn expect to live in Guatemala?,50,50,1,1,Guatemala (2007) life expectancy in years: 70.26.,7,70.26,True,7.0,False,False
+2007,How much gross domestic product per person does Hungary have?,56,56,2,2,Hungary (2007) GDP per capita: 18008.94.,94,18008.94,True,94.0,False,False
+2007,How many people live in India?,58,58,0,0,India (2007) population in persons: 1110396331.,69,1110396331.0,True,69.0,False,False
+2007,"How much gross domestic product per person does Korea, Dem. Rep. have?",69,69,2,2,"Korea, Dem. Rep. (2007) GDP per capita: 1593.07.",68.7,1593.07,True,68.7,False,False
+2007,How many people live in Lesotho?,73,73,0,0,Lesotho (2007) population in persons: 2012649.,69,2012649.0,True,69.0,False,False
+2007,How much gross domestic product per person does Liberia have?,74,74,2,2,Liberia (2007) GDP per capita: 414.51.,443.41,414.51,True,443.41,False,False
+2007,What is the current population of Madagascar?,76,76,0,0,Madagascar (2007) population in persons: 19167654.,7654,19167654.0,True,7654.0,False,False
+2007,How many people live in Madagascar?,76,76,0,0,Madagascar (2007) population in persons: 19167654.,7654,19167654.0,True,7654.0,False,False
+2007,How many people live in Mali?,79,79,0,0,Mali (2007) population in persons: 12031795.,69,12031795.0,True,69.0,False,False
+2007,How much gross domestic product per person does Mauritania have?,80,80,2,2,Mauritania (2007) GDP per capita: 1803.15.,68.7,1803.15,True,68.7,False,False
+2007,What is the current population of Mozambique?,86,86,0,0,Mozambique (2007) population in persons: 19951656.,951656,19951656.0,True,951656.0,False,False
+2007,How many people live in Mozambique?,86,86,0,0,Mozambique (2007) population in persons: 19951656.,69,19951656.0,True,69.0,False,False
+2007,What is the GDP per capita of Nigeria?,94,94,2,2,Nigeria (2007) GDP per capita: 2013.98.,3.98,2013.98,True,3.98,False,False
+2007,How much gross domestic product per person does Nigeria have?,94,94,2,2,Nigeria (2007) GDP per capita: 2013.98.,98,2013.98,True,98.0,False,False
+2007,How much gross domestic product per person does Norway have?,95,95,2,2,Norway (2007) GDP per capita: 49357.19.,4357.19.,49357.19,True,4357.19,False,False
+2007,How much gross domestic product per person does Puerto Rico have?,104,104,2,2,Puerto Rico (2007) GDP per capita: 19328.71.,87.7,19328.71,True,87.7,False,False
+2007,How many people live in Sao Tome and Principe?,108,108,0,0,Sao Tome and Principe (2007) population in persons: 199579.,69,199579.0,True,69.0,False,False
+2007,What is the current population of Slovenia?,115,115,0,0,Slovenia (2007) population in persons: 2009245.,7245.,2009245.0,True,7245.0,False,False
+2007,How many people live in Slovenia?,115,115,0,0,Slovenia (2007) population in persons: 2009245.,69,2009245.0,True,69.0,False,False
+2007,What is the current population of Somalia?,116,116,0,0,Somalia (2007) population in persons: 9118773.,98743,9118773.0,True,98743.0,False,False
+2007,How many people live in Somalia?,116,116,0,0,Somalia (2007) population in persons: 9118773.,69,9118773.0,True,69.0,False,False
+2007,How many people live in Syria?,124,124,0,0,Syria (2007) population in persons: 19314747.,69,19314747.0,True,69.0,False,False
+2007,How much gross domestic product per person does Trinidad and Tobago have?,129,129,2,2,Trinidad and Tobago (2007) GDP per capita: 18008.51.,175,18008.51,True,175.0,False,False

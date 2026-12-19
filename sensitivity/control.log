@@ -1,0 +1,28 @@
+Hashes, forecast error, archived estimate and fresh CI 158 4.263256414560601e-14 [np.float64(8.091203703703703), np.float64(7.700925925925926), np.float64(8.488425925925926)]
+stable adaptive realized costs matching validation, test 546 663
+original         contrast  mean_pp    lo95    hi95
+        combined   8.2655  7.8853  8.6504
+        residual   0.1434  0.1372  0.1495
+         ranking   6.5576  6.2070  6.9049
+grid_reselection   1.7533  1.5539  1.9480
+  grid_expansion   0.1399  0.0721  0.2115
+  volume_vs_grid  -0.1888 -0.3100 -0.0681
+ volume_vs_all_k  -0.3286 -0.4444 -0.2122
+stable adaptive realized costs matching validation, test 546 662
+strict         contrast  mean_pp    lo95    hi95
+        combined   8.5261  8.1399  8.9082
+        residual   0.1496  0.1433  0.1559
+         ranking   6.7877  6.4327  7.1432
+grid_reselection   1.7850  1.5860  1.9811
+  grid_expansion   0.1377  0.0686  0.2101
+  volume_vs_grid  -0.1962 -0.3181 -0.0748
+ volume_vs_all_k  -0.3339 -0.4502 -0.2162
+stable adaptive realized costs matching validation, test 276 332
+equal         contrast  mean_pp    lo95    hi95
+        combined   7.9120  7.5250  8.2917
+        residual   0.1565  0.1505  0.1630
+         ranking   6.7134  6.3602  7.0616
+grid_reselection   1.5375  1.3449  1.7269
+  grid_expansion   0.1435  0.0787  0.2097
+  volume_vs_grid  -0.4954 -0.6620 -0.3343
+ volume_vs_all_k  -0.6389 -0.8106 -0.4713

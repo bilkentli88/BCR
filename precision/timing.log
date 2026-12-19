@@ -1,0 +1,8 @@
+overlap train vs validation, dev vs test 21 21
+      fit  events     b   k  successes  best_fixed
+0    full     108  0.35  20        161         161
+1    full     108  0.60  34        240         240
+2    full     108  0.85  49        279         279
+3  purged      87  0.35  20        158         158
+4  purged      87  0.60  34        236         236
+5  purged      87  0.85  49        279         279

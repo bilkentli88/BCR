@@ -1,0 +1,35 @@
+subject                50
+relation               80
+value                 109
+operation             109
+all_fields             50
+answer                107
+original_M            109
+original_V            107
+self_after              6
+self_before             3
+property_as_entity     54
+dtype: int64
+pid
+P17    6
+Name: self_after, dtype: int64
+                              title  position          repair_raw
+event_id                                                         
+Q36704__P17__2442599608  Yugoslavya        26  ANSWER: Yugoslavia
+Q837__P17__2479370542         Nepal        50  ANSWER: BİLİNMİYOR
+            qid  adaptive_success  fixed1_success  difference
+self_after                                                   
+False       336               328             324           4
+True         40                40              40           0
+             qid  adaptive_success  fixed1_success  difference
+self_before                                                   
+False        360               352             348           4
+True          16                16              16           0
+            qid  adaptive_success  fixed1_success  difference
+all_fields                                                   
+False       212               209             207           2
+True        164               159             157           2
+            qid  adaptive_success  fixed1_success
+title                                            
+Nepal         4                 4               4
+Yugoslavya    5                 5               5

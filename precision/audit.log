@@ -1,0 +1,10 @@
+source_match    2556
+correct         2475
+literal         2342
+dtype: int64
+n, clusters, discordant requests, discordant entities, nonzero clusters, SE pp, approx MDE pp 376 101 10 10 10 0.8556552272896436 2.3958346364110024
+     policy   total    gain        pp       low      high
+0     point  121662   889.0  0.730713  0.475786  0.990767
+1    replay  121662    52.0  0.042741 -0.058480  0.138304
+2  periodic  121662   973.0  0.799757  0.458036  1.120349
+3      lazy  121662  4475.0  3.678223  3.316279  4.031924
